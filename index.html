@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salud Mental - Mente Sana en Cuerpo Sano</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <header class="contenedor-header">
+        <div class="header-content">
+            <i class="fas fa-brain header-icon"></i>
+            <div class="header-text">
+                <h1>MENTE SANA</h1>
+                <h2>EN CUERPO SANO</h2>
+            </div>
+        </div>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="menu">
+        <ul class="menu-list">
+            <li><a href="#inicio"><i class="fas fa-home"></i> INICIO</a></li>
+            <li><a href="#servicios"><i class="fas fa-info-circle"></i> SERVICIOS</a></li>
+            <li><a href="#alerta"><i class="fas fa-exclamation-triangle"></i> SEÑALES DE ALERTA</a></li>
+            <li><a href="#contacto"><i class="fas fa-envelope"></i> CONTACTO</a></li>
+            <li><a href="#multimedia"><i class="fas fa-video"></i> MULTIMEDIA</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio" class="seccion">
+            <div class="seccion-container">
+                <h2><i class="fas fa-heart"></i> BIENVENIDO</h2>
+                <p>Bienvenido a nuestro sitio web informativo sobre la salud mental. Este espacio busca concientizar y promover la prevención en tu bienestar emocional y psicológico.</p>
+                <p>Tu salud mental es tan importante como tu salud física. Aquí encontrarás información valiosa, recursos y apoyo para tu camino hacia una vida más equilibrada y saludable.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SERVICIOS (FLEXBOX) -->
+        <section id="servicios" class="seccion">
+            <div class="seccion-container">
+                <h2><i class="fas fa-stethoscope"></i> INFORMACIÓN Y SERVICIOS</h2>
+                <div class="servicios-flex">
+                    <div class="tarjeta-servicio">
+                        <i class="fas fa-brain"></i>
+                        <h3>¿Qué es la salud mental?</h3>
+                        <p>Es el bienestar emocional, psicológico y social de las personas. Incluye cómo nos sentimos, pensamos y actuamos en la vida cotidiana.</p>
+                    </div>
+                    <div class="tarjeta-servicio">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Prevención y Cuidado</h3>
+                        <p>La prevención ayuda a detectar problemas a tiempo y mejorar significativamente la calidad de vida. Es fundamental cuidar nuestra salud mental.</p>
+                    </div>
+                    <div class="tarjeta-servicio">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <h3>Apoyo Disponible</h3>
+                        <p>Contamos con recursos y profesionales capacitados para brindarte apoyo en tu proceso de bienestar y recuperación emocional.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SEÑALES DE ALERTA (GRID) -->
+        <section id="alerta" class="seccion">
+            <div class="seccion-container">
+                <h2><i class="fas fa-warning"></i> SEÑALES DE ALERTA</h2>
+                <p>Algunas señales comunes que requieren atención profesional. Si experimentas varios de estos síntomas, considera buscar ayuda.</p>
+                
+                <div class="alertas-grid">
+                    <div class="tarjeta-alerta">
+                        <div class="alerta-icono">
+                            <i class="fas fa-tired"></i>
+                        </div>
+                        <h3>Estrés</h3>
+                        <p>Cansancio constante y falta de concentración en actividades diarias</p>
+                    </div>
+                    
+                    <div class="tarjeta-alerta">
+                        <div class="alerta-icono">
+                            <i class="fas fa-heart-crack"></i>
+                        </div>
+                        <h3>Ansiedad</h3>
+                        <p>Nerviosismo excesivo, insomnio y preocupación constante</p>
+                    </div>
+                    
+                    <div class="tarjeta-alerta">
+                        <div class="alerta-icono">
+                            <i class="fas fa-cloud-rain"></i>
+                        </div>
+                        <h3>Depresión</h3>
+                        <p>Tristeza persistente, pérdida de interés en actividades</p>
+                    </div>
+                    
+                    <div class="tarjeta-alerta">
+                        <div class="alerta-icono">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Cambios Cognitivos</h3>
+                        <p>Dificultad para recordar, decidir o pensar con claridad</p>
+                    </div>
+                    
+                    <div class="tarjeta-alerta">
+                        <div class="alerta-icono">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Cambios de Apetito</h3>
+                        <p>Aumento o disminución significativa del apetito</p>
+                    </div>
+                    
+                    <div class="tarjeta-alerta">
+                        <div class="alerta-icono">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <h3>Problemas de Sueño</h3>
+                        <p>Insomnio, dormir demasiado o sueño no reparador</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto" class="seccion">
+            <div class="seccion-container">
+                <h2><i class="fas fa-comments"></i> FORMULARIO DE CONTACTO</h2>
+                <p>¿Tienes preguntas o necesitas apoyo? Contáctanos completando el siguiente formulario.</p>
+                
+                <form class="formulario-contacto">
+                    <div class="grupo-formulario">
+                        <label for="nombre"><i class="fas fa-user"></i> Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="email"><i class="fas fa-envelope"></i> Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="telefono"><i class="fas fa-phone"></i> Teléfono (opcional):</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="motivo"><i class="fas fa-list"></i> Motivo de contacto:</label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="">-- Seleccione una opción --</option>
+                            <option value="consulta">Consulta General</option>
+                            <option value="apoyo">Solicitud de Apoyo</option>
+                            <option value="informacion">Información Adicional</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="mensaje"><i class="fas fa-pen"></i> Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-enviar">
+                        <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </section>
+
+               <!-- SECCIÓN MULTIMEDIA -->
+<section id="multimedia" class="seccion">
+    <div class="seccion-container">
+        <h2><i class="fas fa-image"></i> MULTIMEDIA</h2>
+        
+        <div class="multimedia-container">
+            <div class="item-multimedia">
+                <h3><i class="fas fa-music"></i> Audio Motivacional</h3>
+                <audio controls>
+                    <source src="salud.mp3" type="audio/mpeg">
+                    Tu navegador no soporta audio.
+                </audio>
+            </div>
+            
+            <div class="item-multimedia">
+                <h3><i class="fas fa-photo-video"></i> Imagen Referencial</h3>
+                <img src="imagen salud mental1.png" alt="Salud Mental y Bienestar">
+            </div>
+            
+            <div class="item-multimedia">
+                <h3><i class="fas fa-video"></i> Video Informativo</h3>
+                <iframe width="100%" style="max-width: 400px; height: 300px;" src="https://www.youtube.com/embed/e6q8YEE4NRE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+       
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="footer-content">
+            <p><i class="fas fa-copyright"></i> 2026 - Sitio Web Educativo sobre Salud Mental</p>
+            <p>Creado con <i class="fas fa-heart" style="color: #e74c3c;"></i> para tu bienestar</p>
+            <div class="redes-sociales">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
